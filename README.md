@@ -2,6 +2,10 @@
 
 I work in tax administration in Indonesia and contribute to open-source software. I'm interested in data analytics, reproducible workflows and practical uses of AI.
 
+## Bug bounty achievements
+
+In 2026, I received rewards for three accepted bug reports on YesWeHack.
+
 ## Personal projects in development
 
 These four projects are still in development. Their repositories are private.
