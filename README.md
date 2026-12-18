@@ -2,7 +2,7 @@
 
 # Christian Himawan
 
-[LinkedIn](https://www.linkedin.com/in/christian-himawan-a538ab122/) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Achrishimm+-user%3Achrishimm)
+[Portfolio](https://chrishimm.github.io/) · [LinkedIn](https://www.linkedin.com/in/christian-himawan-a538ab122/) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Achrishimm+-user%3Achrishimm)
 
 I work in tax administration in Indonesia. When a task keeps coming back, I automate the repeatable steps so I can spend more time looking into exceptions. Outside work, I build small tools for working with data and contribute to open-source software.
 
